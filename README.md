@@ -5,14 +5,26 @@ A simple web application to help students track and manage their daily expenses.
 ## Team: Code Crafters
 
 ### Team Members
-
 - Faryal Gul – JavaScript Logic and Storage
-- [Khadija Shahid] – HTML and Frontend
+- Khadija Shahid – HTML and Frontend
 
-## Project Overview
+## Problem
+Students often find it difficult to keep track of their daily expenses and understand where their money is being spent.
 
-SpendSmart helps students record their daily expenses, manage spending and understand where their money goes.
+## Solution
+SpendSmart provides a simple web application where students can record expenses, view their total spending, and track expenses by category.
 
-## Frontend Contribution
+## MVP Features
+1. Add and delete daily expenses.
+2. View total expenses and category-wise spending.
+3. Save expenses using LocalStorage so data remains available after refreshing the browser.
 
-I am responsible for the HTML structure and frontend design of SpendSmart.
+## Tech Stack
+- HTML – Page structure
+- CSS – Frontend styling
+- JavaScript – Application logic and functionality
+- LocalStorage – Saving expense data in the browser
+
+## Team Roles
+- Faryal Gul: JavaScript logic, expense management, category-wise calculations, and LocalStorage.
+- Khadija Shahid: HTML structure and frontend design.
