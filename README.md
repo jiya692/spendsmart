@@ -22,9 +22,13 @@ SpendSmart provides a simple web-based solution that allows students to record a
 
 ### Project Screenshots
 
-*Screenshots will be added here.*
+<img width="1210" height="263" alt="image" src="https://github.com/user-attachments/assets/ff1b0e29-8923-47b4-a277-9bee6883d3b1" />
 
-<!-- Add 2–3 project screenshots here after uploading them to the repository. -->
+<img width="562" height="485" alt="image" src="https://github.com/user-attachments/assets/6f270c5f-d2fd-4e56-9495-cd3246f02d4d" />
+
+<img width="608" height="497" alt="image" src="https://github.com/user-attachments/assets/1b4d8ac6-890a-4da2-992d-998750f9e922" />
+
+<img width="1261" height="320" alt="image" src="https://github.com/user-attachments/assets/a770ceb8-5fcf-45b3-a8df-65e024e62ed3" />
 
 ## Tech Stack
 
