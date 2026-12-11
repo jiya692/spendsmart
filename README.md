@@ -36,4 +36,4 @@ SpendSmart provides a simple web application where students can record expenses,
 - **LinkedIn Post:** https://www.linkedin.com/feed/update/urn:li:activity:7533079389127761920/
 
 ## Project Demonstration Video
-Not available yet.
+YouTube: https://youtu.be/omx9fFhwXME
