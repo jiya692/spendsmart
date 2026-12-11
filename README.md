@@ -5,8 +5,8 @@ A simple web application to help students track and manage their daily expenses.
 ## Team: Code Crafters
 
 ### Team Members
-- Faryal Gul – JavaScript Logic and Storage
-- Khadija Shahid – HTML and Frontend
+- Faryal Gul – 023-24-0014
+- Khadija Shahid – 023-24-0010
 
 ## Problem
 Students often find it difficult to keep track of their daily expenses and understand where their money is being spent.
@@ -28,3 +28,12 @@ SpendSmart provides a simple web application where students can record expenses,
 ## Team Roles
 - Faryal Gul: JavaScript logic, expense management, category-wise calculations, and LocalStorage.
 - Khadija Shahid: HTML structure and frontend design.
+
+## Project Links
+
+- **GitHub Repository:** https://github.com/jiya692/spendsmart
+- **Live Project:** https://jiya692.github.io/spendsmart/
+- **LinkedIn Post:** https://www.linkedin.com/feed/update/urn:li:activity:7533079389127761920/
+
+## Project Demonstration Video
+Not available yet.
